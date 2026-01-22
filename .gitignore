@@ -1,0 +1,19 @@
+# Ne pas versionner les fichiers de build / temporaires
+bin/
+obj/
+.vs/
+
+# Bases de données locales
+*.db
+*.sqlite
+
+# Fichiers utilisateur / temporaires
+*.user
+*.log
+*.tmp
+*.cache
+
+# Binaires compilés
+*.exe
+*.dll
+*.pdb
